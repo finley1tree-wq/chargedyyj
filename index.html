@@ -542,13 +542,13 @@ Victoria BC</p>
 
     <nav class="picker" role="tablist" aria-label="Choose what to look at" aria-orientation="vertical">
       <button class="pick" type="button" role="tab" id="tab-kiosk-3d" data-item="kiosk-3d" aria-controls="view" aria-selected="true">
-        <span class="thumb"><img id="thumb-kiosk-3d" src="img/kiosk-render-thumb.webp?v=2" alt="" loading="lazy"><span class="tag">3D</span></span>
+        <span class="thumb"><img id="thumb-kiosk-3d" src="img/kiosk-render-thumb.webp?v=3" alt="" loading="lazy"><span class="tag">3D</span></span>
         <span class="meta"><span>Kiosk
 3D</span><span>48 slots, 43-inch screen
 drag to turn</span></span>
       </button>
       <button class="pick" type="button" role="tab" id="tab-kiosk-photo" data-item="kiosk-photo" aria-controls="view" aria-selected="false" tabindex="-1">
-        <span class="thumb"><img src="img/kiosk-render-thumb.webp?v=2" alt="" loading="lazy"></span>
+        <span class="thumb"><img src="img/kiosk-render-thumb.webp?v=3" alt="" loading="lazy"></span>
         <span class="meta"><span>Kiosk
 studio render</span><span>48 slots
 1.78 m tall</span></span>
@@ -566,7 +566,7 @@ picture</span><span>Front and back
 5,000 mAh</span></span>
       </button>
       <button class="pick" type="button" role="tab" id="tab-spec-sheet" data-item="spec-sheet" aria-controls="view" aria-selected="false" tabindex="-1">
-        <span class="thumb"><img src="img/kiosk-spec-sheet-thumb.webp" alt="" loading="lazy"></span>
+        <span class="thumb"><img src="img/kiosk-spec-sheet-thumb.webp?v=3" alt="" loading="lazy"></span>
         <span class="meta"><span>Spec sheet
 scale drawing</span><span>664 x 180 x 1783 mm
 person for scale</span></span>
@@ -577,7 +577,7 @@ person for scale</span></span>
       <div class="panel panel-3d" data-panel="kiosk-3d" id="kiosk3d" tabindex="0" role="img"
         aria-label="3D model of the Charged YYJ stand-up kiosk, 1.78 metres tall, with a 43-inch screen and 48 power bank slots. Drag, or use the arrow keys, to turn it."></div>
       <div class="panel zoomable" data-panel="kiosk-photo" hidden>
-        <img src="img/kiosk-render.webp?v=2" alt="The Charged YYJ stand-up kiosk: a tall black cabinet with a 43-inch portrait screen saying Phone dying?, a rent panel below it and 48 power bank slots" loading="lazy">
+        <img src="img/kiosk-render.webp?v=3" alt="The Charged YYJ stand-up kiosk: a tall black cabinet with a 43-inch portrait screen saying Phone dying?, a rent panel below it and 48 power bank slots" loading="lazy">
       </div>
       <div class="panel panel-3d" data-panel="power-bank-3d" id="bank3d" tabindex="0" role="img" hidden
         aria-label="3D model of the Charged YYJ power bank, 132 by 66 by 15 millimetres, with built-in Lightning, USB-C and Micro-USB cables on the back. Drag, or use the arrow keys, to turn it."></div>
@@ -585,7 +585,7 @@ person for scale</span></span>
         <img src="img/power-bank-hero.webp" alt="A Charged YYJ power bank, front and back, with built-in Lightning, USB-C and Micro-USB cables" loading="lazy">
       </div>
       <div class="panel zoomable" data-panel="spec-sheet" hidden>
-        <img class="paper" src="img/kiosk-spec-sheet-full.webp" alt="Charged YYJ kiosk spec sheet: front and side views with dimensions (664 by 180 mm footprint, 1,783 mm tall), and the kiosk beside a 175 cm person, a 155 cm snowboard and a drinking fountain for scale" loading="lazy">
+        <img class="paper" src="img/kiosk-spec-sheet-full.webp?v=3" alt="Charged YYJ kiosk spec sheet: front and side views with dimensions (664 by 180 mm footprint, 1,783 mm tall), and the kiosk beside a 175 cm person, a 155 cm snowboard and a drinking fountain for scale" loading="lazy">
       </div>
       <div class="viewbar">
         <span class="what" id="view-what">Kiosk · 3D</span>
@@ -596,13 +596,14 @@ person for scale</span></span>
     <aside class="details glow">
       <article class="copy" id="detail-kiosk-3d" data-detail="kiosk-3d">
         <h2>[the kiosk]</h2>
-        <p>Our stand-up station for lodges, lobbies and other busy spots. A big 43-inch screen up top, and 48 charged power banks below. Take one, keep going, and drop it back in any free slot.</p>
+        <p>Our stand-up station for lodges, lobbies and other busy spots: the Litapower ZD-G48. A 43-inch screen up top, and 48 charged power banks below. Take one, keep going, and drop it back in any free slot.</p>
         <dl class="specs">
           <dt>Size</dt><dd>664 x 180 mm footprint, 1.78 m tall</dd>
           <dt>Weight</dt><dd>About 75 kg</dd>
           <dt>Slots</dt><dd>48 power banks</dd>
           <dt>Screen</dt><dd>43-inch</dd>
-          <dt>Power</dt><dd>One regular 120 V outlet</dd>
+          <dt>Power</dt><dd>One regular 120 V outlet, 350 W rated</dd>
+          <dt>Pay</dt><dd>Scan the QR code, pay by phone: Apple Pay, Google Pay, Visa, Mastercard</dd>
           <dt>Staff</dt><dd>Hands-off: we stock and look after it</dd>
         </dl>
         <p class="hint">Drag to turn it, or use the arrow keys.</p>
@@ -763,10 +764,10 @@ person for scale</span></span>
      ======================================================================== */
   var ITEMS = {
     'kiosk-3d': { what: 'Kiosk · 3D', act: 'Drag to turn' },
-    'kiosk-photo': { what: 'Kiosk · studio render', full: 'img/kiosk-render.webp?v=2' },
+    'kiosk-photo': { what: 'Kiosk · studio render', full: 'img/kiosk-render.webp?v=3' },
     'power-bank-3d': { what: 'Power bank · 3D', act: 'Drag to turn' },
     'power-bank-photo': { what: 'Power bank · picture', full: 'img/power-bank-hero.webp' },
-    'spec-sheet': { what: 'Spec sheet · scale drawing', full: 'img/kiosk-spec-sheet-full.webp' }
+    'spec-sheet': { what: 'Spec sheet · scale drawing', full: 'img/kiosk-spec-sheet-full.webp?v=3' }
   };
   // While someone turns a 3D model the dots tuck away; they come back 2 seconds after it stops.
   var dotsHold = { until: 0 };
@@ -2068,161 +2069,132 @@ person for scale</span></span>
   }
 
 
-  /* ---------- The stand-up kiosk (48 slots, 43-inch screen) ----------
-     Built from the factory catalogue (ZD-G48): 664 mm wide, 180 mm deep, 1783 mm tall, 75 kg.
-     1 unit = 100 mm, like the bar station. A slim cabinet with rounded top corners on a low plinth,
-     a portrait 43-inch screen up top, a rent panel under it, then 48 slots in four columns. */
+  /* ---------- The stand-up kiosk: Litapower ZD-G48 (48 slots, 43-inch screen) ----------
+     Matched to the factory catalogue picture and spec table: 664 mm wide, 180 mm deep, 1783 mm tall.
+     Matte black steel; a thin flat front slab with small rounded top corners, a sloped back box
+     behind it (deeper at the foot), a flat base plate. The 43-inch portrait screen fills the top with
+     a thin bezel; its bottom strip is the white rental bar (QR code, steps, payment marks). Below it,
+     48 yellow power bank ends sit flush in four columns (two pairs), in two blocks of six rows, and
+     the brand badge is a yellow pill near the foot. 1 unit = 100 mm. */
   function buildKiosk(T, kit) {
-    var W = 6.64, D = 1.8, H = 17.83, FRONT = 0.8;
-    var PL_H = 0.3, CW = 6.3, CD = 1.6, CH = H - PL_H;
+    var W = 6.64, D = 1.8, H = 17.83;
+    var PL_H = 0.25, CW = 6.3, CH = H - PL_H, SLAB = 0.8;
     var S = kit.tex || 1;
     var kiosk = new T.Group();
     function add(geo, mat, x, y, z) { var m = new T.Mesh(geo, mat); m.position.set(x || 0, y || 0, z || 0); kiosk.add(m); return m; }
+    var CF = D / 2 - 0.12;   // front face of the slab (the base plate sticks out 12 mm in front)
 
-    // Screen picture: portrait 43-inch (16:9), drawn at 576 x 1024.
+    // Screen picture: 43-inch portrait (16:9) at 576 x 1024. The bottom 11 % is the white rental bar.
     var sc = document.createElement('canvas'); sc.width = Math.round(576 * S); sc.height = Math.round(1024 * S);
     var g2 = sc.getContext('2d'); g2.scale(sc.width / 576, sc.height / 1024);
     (function (w, h) {
-      var bg = g2.createLinearGradient(0, 0, w, h);
+      var BAR = 112, sh = h - BAR;
+      var bg = g2.createLinearGradient(0, 0, w, sh);
       bg.addColorStop(0, '#1a1b20'); bg.addColorStop(1, '#060607');
-      g2.fillStyle = bg; g2.fillRect(0, 0, w, h);
-      var glow = g2.createRadialGradient(w * 0.7, h * 0.78, 10, w * 0.7, h * 0.78, 520);
+      g2.fillStyle = bg; g2.fillRect(0, 0, w, sh);
+      var glow = g2.createRadialGradient(w * 0.7, sh * 0.8, 10, w * 0.7, sh * 0.8, 480);
       glow.addColorStop(0, 'rgba(245,197,24,0.12)'); glow.addColorStop(1, 'rgba(245,197,24,0)');
-      g2.fillStyle = glow; g2.fillRect(0, 0, w, h);
+      g2.fillStyle = glow; g2.fillRect(0, 0, w, sh);
       g2.textBaseline = 'alphabetic'; g2.textAlign = 'left';
       g2.font = '700 34px ' + SANS;
-      g2.fillStyle = '#ffffff'; g2.fillText('CHARGED', 56, 110);
-      g2.fillStyle = '#f5c518'; g2.fillText('YYJ', 56 + g2.measureText('CHARGED ').width, 110);
-      g2.fillRect(56, 128, 40, 6);
+      g2.fillStyle = '#ffffff'; g2.fillText('CHARGED', 52, 100);
+      g2.fillStyle = '#f5c518'; g2.fillText('YYJ', 52 + g2.measureText('CHARGED ').width, 100);
+      g2.fillRect(52, 118, 40, 6);
       g2.fillStyle = '#ffffff'; g2.font = '700 104px ' + SANS;
-      g2.fillText('Phone', 52, 380); g2.fillText('dying?', 52, 494);
+      g2.fillText('Phone', 48, 340); g2.fillText('dying?', 48, 454);
       g2.fillStyle = '#c9c9cf'; g2.font = '400 30px ' + SANS;
-      g2.fillText('Grab a charged power bank,', 56, 580); g2.fillText('keep going, return it later.', 56, 622);
-      g2.fillStyle = '#f5c518'; g2.font = '700 68px ' + SANS; g2.fillText('$9 · 24 h', 56, 760);
-      // big yellow bolt
-      g2.save(); g2.translate(420, 840); g2.fillStyle = '#f5c518';
-      g2.beginPath(); g2.moveTo(30, -150); g2.lineTo(-60, 20); g2.lineTo(0, 20); g2.lineTo(-30, 150); g2.lineTo(70, -30); g2.lineTo(10, -30); g2.closePath(); g2.fill();
+      g2.fillText('Grab a charged power bank,', 52, 540); g2.fillText('keep going, return it later.', 52, 582);
+      g2.fillStyle = '#f5c518'; g2.font = '700 68px ' + SANS; g2.fillText('$9 · 24 h', 52, 712);
+      g2.save(); g2.translate(430, 770); g2.fillStyle = '#f5c518';
+      g2.beginPath(); g2.moveTo(30, -130); g2.lineTo(-55, 20); g2.lineTo(0, 20); g2.lineTo(-28, 130); g2.lineTo(65, -28); g2.lineTo(10, -28); g2.closePath(); g2.fill();
       g2.restore();
-      g2.fillStyle = '#8f8f8f'; g2.font = '400 20px ' + MONO; g2.fillText('RENT  →  CHARGE  →  RETURN', 56, 960);
+      // white rental bar: QR, title, arrow, steps, payment marks
+      g2.fillStyle = '#ffffff'; g2.fillRect(0, sh, w, BAR);
+      var qx = 14, qy = sh + 12, qs = 88, cell = qs / 22;
+      g2.fillStyle = '#111';
+      for (var yy = 0; yy < 22; yy++) for (var xx = 0; xx < 22; xx++) {
+        var finder = (xx < 7 && yy < 7) || (xx > 14 && yy < 7) || (xx < 7 && yy > 14);
+        var on = finder ? ((xx % 21 === 0 || yy % 21 === 0 || xx === 6 || yy === 6 || xx === 15 || yy === 15) || ((xx % 15 > 1 && xx % 15 < 5) && (yy % 15 > 1 && yy % 15 < 5)))
+          : ((xx * 7 + yy * 13 + xx * yy) % 5 < 2);
+        if (on) g2.fillRect(qx + xx * cell, qy + yy * cell, cell + 0.3, cell + 0.3);
+      }
+      g2.fillStyle = '#111'; g2.font = '700 27px ' + SANS; g2.fillText('Power Bank Rental Station', 116, sh + 38);
+      g2.font = '700 30px ' + SANS; g2.fillText('←', 118, sh + 74);
+      g2.fillStyle = '#111'; rrect(g2, 158, sh + 52, 262, 28, 4); g2.fill();
+      g2.fillStyle = '#f5c518'; g2.font = '600 16px ' + SANS; g2.fillText('Scan   ·   Rent   ·   Charge   ·   Return', 170, sh + 72);
+      g2.fillStyle = '#555'; g2.font = '600 15px ' + SANS; g2.fillText('Apple Pay   Google Pay   Visa   Mastercard', 116, sh + 102);
+      g2.fillStyle = '#f5c518'; g2.font = '900 44px ' + SANS; g2.fillText('⚡', 486, sh + 66);
+      g2.fillStyle = '#111'; g2.font = '800 15px ' + SANS; g2.fillText('CHARGED YYJ', 456, sh + 98);
     })(576, 1024);
     var screenTex = canvasTex(T, sc, kit.aniso);
 
-    // Rent panel under the screen: a white tag with the contactless mark, and the steps.
-    var pc = document.createElement('canvas'); pc.width = Math.round(1024 * S); pc.height = Math.round(170 * S);
-    var p2 = pc.getContext('2d'); p2.scale(pc.width / 1024, pc.height / 170);
-    (function (w, h) {
-      p2.fillStyle = '#101012'; p2.fillRect(0, 0, w, h);
-      p2.fillStyle = '#ffffff'; rrect(p2, 24, 20, 130, 130, 16); p2.fill();
-      p2.save(); p2.strokeStyle = '#0b0b0d'; p2.lineCap = 'round';
-      var cx = 89, cy = 85, r = 44;
-      p2.lineWidth = r * 0.12; p2.beginPath(); p2.arc(cx, cy, r * 0.94, 0, Math.PI * 2); p2.stroke();
-      p2.lineWidth = r * 0.18;
-      for (var i = 0; i < 4; i++) { p2.beginPath(); p2.arc(cx - r * 0.91, cy, r * (0.386 + i * 0.3), -0.63, 0.63); p2.stroke(); }
-      p2.restore();
-      p2.textBaseline = 'middle';
-      p2.fillStyle = '#ffffff'; p2.font = '700 44px ' + SANS; p2.fillText('Rent a power bank', 190, 62);
-      p2.fillStyle = '#f5c518'; p2.font = '500 28px ' + SANS; p2.fillText('Pay here, take one below, return to any slot', 190, 114);
-    })(1024, 170);
-    var panelTex = canvasTex(T, pc, kit.aniso);
-
-    // Foot badge
-    var bc = document.createElement('canvas'); bc.width = Math.round(512 * S); bc.height = Math.round(128 * S);
-    var b2 = bc.getContext('2d'); b2.scale(bc.width / 512, bc.height / 128);
-    b2.fillStyle = '#f5c518'; rrect(b2, 0, 0, 512, 128, 64); b2.fill();
-    b2.fillStyle = '#0b0b0d'; b2.font = '700 54px ' + SANS; b2.textAlign = 'center'; b2.textBaseline = 'middle';
-    b2.fillText('CHARGED YYJ', 256, 68);
+    // Brand badge near the foot: yellow pill
+    var bc = document.createElement('canvas'); bc.width = Math.round(512 * S); bc.height = Math.round(150 * S);
+    var b2 = bc.getContext('2d'); b2.scale(bc.width / 512, bc.height / 150);
+    b2.fillStyle = '#f5c518'; rrect(b2, 0, 0, 512, 150, 75); b2.fill();
+    b2.fillStyle = '#0b0b0d'; b2.font = '800 60px ' + SANS; b2.textAlign = 'center'; b2.textBaseline = 'middle';
+    b2.fillText('⚡ CHARGED YYJ', 256, 80);
     var badgeTex = canvasTex(T, bc, kit.aniso);
 
-    // Materials: powder-coated black steel cabinet, the same slot parts as the bar station.
-    var steel = new T.MeshPhysicalMaterial({ color: new T.Color(0.018, 0.018, 0.02), roughness: 0.42, metalness: 0.15, clearcoat: 0.3, clearcoatRoughness: 0.3 });
-    var plinthMat = new T.MeshStandardMaterial({ color: new T.Color(0.012, 0.012, 0.013), roughness: 0.55, metalness: 0.2 });
+    // Materials: matte powder-coated black steel, yellow power bank ends.
+    var steel = new T.MeshPhysicalMaterial({ color: new T.Color(0.016, 0.016, 0.018), roughness: 0.62, metalness: 0.1, clearcoat: 0.12, clearcoatRoughness: 0.5 });
+    var plateMat = new T.MeshStandardMaterial({ color: new T.Color(0.012, 0.012, 0.013), roughness: 0.5, metalness: 0.25 });
     var ink = new T.MeshLambertMaterial({ color: new T.Color(0.006, 0.006, 0.007) });
-    var recess = new T.MeshStandardMaterial({ color: new T.Color(0.012, 0.012, 0.013), roughness: 0.7, metalness: 0, aoMap: pocketAoTex(T), aoMapIntensity: 1 });
-    recess.onBeforeCompile = function (sh) {
-      sh.fragmentShader = sh.fragmentShader.replace('#include <aomap_fragment>',
-        '#include <aomap_fragment>\n\treflectedLight.directDiffuse *= ambientOcclusion;\n\treflectedLight.directSpecular *= ambientOcclusion;');
-    };
-    var panelMat = new T.MeshPhysicalMaterial({ color: new T.Color(0.01, 0.01, 0.011), roughness: 0.3, metalness: 0, clearcoat: 0.35, clearcoatRoughness: 0.18 });
-    var lipMat = new T.MeshStandardMaterial({ color: new T.Color(0.01, 0.01, 0.011), roughness: 0.5, metalness: 0 });
-    var bankMat = new T.MeshPhysicalMaterial({ color: new T.Color(0.012, 0.012, 0.013), roughness: 0.38, metalness: 0, clearcoat: 0.5, clearcoatRoughness: 0.25 });
-    var yellow = new T.MeshBasicMaterial({ color: srgb(T, 0xf5c518), toneMapped: false });
-    var green = new T.MeshBasicMaterial({ color: srgb(T, 0x3dff86), toneMapped: false });
-    var ledGlow = new T.MeshBasicMaterial({ map: radialTex(T, [[0, 'rgba(255,255,255,1)'], [0.25, 'rgba(255,255,255,0.35)'], [1, 'rgba(255,255,255,0)']]),
-      color: srgb(T, 0x3dff86), transparent: true, opacity: 0.45, blending: T.AdditiveBlending, depthWrite: false, toneMapped: false });
+    var bankYellow = new T.MeshPhysicalMaterial({ color: srgb(T, 0xf2c200), roughness: 0.35, metalness: 0, clearcoat: 0.4, clearcoatRoughness: 0.2 });
+    var notchMat = new T.MeshBasicMaterial({ color: 0x1a1a1a });
+    var portMat = new T.MeshBasicMaterial({ color: 0x000000 });
     var glass = softCap(new T.MeshPhysicalMaterial({ color: 0x000000, roughness: 0.05, metalness: 0, clearcoat: 1, clearcoatRoughness: 0.02,
       transparent: true, blending: T.AdditiveBlending, depthWrite: false, envMapIntensity: 0.8 }), 0.05);
-    var maskMat = new T.MeshBasicMaterial({
-      colorWrite: false, depthWrite: false, stencilWrite: true, stencilRef: 1,
-      stencilFunc: T.AlwaysStencilFunc, stencilZPass: T.ReplaceStencilOp
-    });
 
-    // Plinth: a low steel base, the full 664 x 180 mm footprint.
-    add(footprintBox(T, W, PL_H, D, 0.04, 0.18, 12), plinthMat);
+    // Base plate: thin, full footprint, small rounded corners.
+    add(footprintBox(T, W, PL_H, D, 0.03, 0.12, 8), plateMat);
 
-    // Cabinet: front outline is a tall rounded rectangle (big radius on top, small at the foot),
-    // face drawn everywhere except the slot openings (stencil).
-    var cabMat = steel.clone();
-    cabMat.stencilWrite = true; cabMat.stencilRef = 1; cabMat.stencilFunc = T.NotEqualStencilFunc;
-    cabMat.stencilFail = T.KeepStencilOp; cabMat.stencilZFail = T.KeepStencilOp; cabMat.stencilZPass = T.KeepStencilOp;
-    var CB = 0.08, hw = CW / 2 - CB, hh = CH - 2 * CB, RT = 0.6, RB = 0.12, outline = [], i, a;
-    for (i = 0; i <= 8; i++) { a = -Math.PI / 2 + i / 8 * Math.PI / 2; outline.push([hw - RB + RB * Math.cos(a), RB + RB * Math.sin(a)]); }
-    for (i = 0; i <= 12; i++) { a = i / 12 * Math.PI / 2; outline.push([hw - RT + RT * Math.cos(a), hh - RT + RT * Math.sin(a)]); }
-    for (i = 0; i <= 12; i++) { a = Math.PI / 2 + i / 12 * Math.PI / 2; outline.push([-hw + RT + RT * Math.cos(a), hh - RT + RT * Math.sin(a)]); }
-    for (i = 0; i <= 8; i++) { a = Math.PI + i / 8 * Math.PI / 2; outline.push([-hw + RB + RB * Math.cos(a), RB + RB * Math.sin(a)]); }
-    var cabDepth = CD - 2 * CB;
-    var cab = bevelSolid(T, polyShape(T, outline), cabDepth, CB, 6);
-    cab.translate(0, PL_H + CB, -cabDepth / 2);
-    add(cab, cabMat);
-    var CF = CD / 2;   // cabinet front face
+    // Front slab: 80 mm thick, front outline with small rounded top corners.
+    var CB = 0.05, hw = CW / 2 - CB, hh = CH - 2 * CB, RT = 0.35, outline = [], i, a;
+    outline.push([hw, 0]);
+    for (i = 0; i <= 10; i++) { a = i / 10 * Math.PI / 2; outline.push([hw - RT + RT * Math.cos(a), hh - RT + RT * Math.sin(a)]); }
+    for (i = 0; i <= 10; i++) { a = Math.PI / 2 + i / 10 * Math.PI / 2; outline.push([-hw + RT + RT * Math.cos(a), hh - RT + RT * Math.sin(a)]); }
+    outline.push([-hw, 0]);
+    var slabDepth = SLAB - 2 * CB;
+    var slab = bevelSolid(T, polyShape(T, outline), slabDepth, CB, 5);
+    slab.translate(0, PL_H + CB, CF - CB - slabDepth);
+    add(slab, steel);
 
-    // Screen: 43-inch portrait, 535 x 952 mm active area, black glass border round it.
-    var SW = 5.35, SH = 9.52, SY = PL_H + CH - 0.45 - SH / 2 - 0.2;
-    add(new T.ShapeGeometry(rrShape(T, SW + 0.3, SH + 0.3, 0.12, 8)), ink, 0, SY, CF + 0.003);
-    add(new T.PlaneGeometry(SW, SH), new T.MeshBasicMaterial({ map: screenTex, toneMapped: false }), 0, SY, CF + 0.006);
-    add(new T.ShapeGeometry(rrShape(T, SW + 0.3, SH + 0.3, 0.12, 8)), glass, 0, SY, CF + 0.009);
+    // Back box: narrower, sloped back (thin at the top, deeper at the foot), as in the factory side view.
+    var BZ = CF - SLAB + 0.02, backPts = [[BZ, PL_H], [BZ, H - 1.6], [BZ - 0.55, H - 1.6], [-D / 2 + 0.12, PL_H]];
+    add(profileSolid(T, backPts, CW - 0.5, 0.04, 0.25), steel);
+    // service port on the right side
+    var port = new T.Mesh(new T.PlaneGeometry(0.22, 0.55), portMat);
+    port.rotation.y = Math.PI / 2; port.position.set(CW / 2 + 0.003, 9.6, CF - SLAB / 2); kiosk.add(port);
 
-    // Rent panel just under the screen
-    var PY = SY - SH / 2 - 0.75;
-    add(decalGeo(T, SW + 0.3, 0.9, 0.08), new T.MeshBasicMaterial({ map: panelTex, toneMapped: false }), 0, PY, CF + 0.004);
+    // Screen: 535 x 952 mm active area, 37 mm below the top, thin black border, glass over it.
+    var SW = 5.35, SH = 9.52, SY = H - 0.37 - SH / 2;
+    add(new T.ShapeGeometry(rrShape(T, SW + 0.16, SH + 0.16, 0.06, 6)), ink, 0, SY, CF + 0.002);
+    add(new T.PlaneGeometry(SW, SH), new T.MeshBasicMaterial({ map: screenTex, toneMapped: false }), 0, SY, CF + 0.005);
+    add(new T.ShapeGeometry(rrShape(T, SW + 0.16, SH + 0.16, 0.06, 6)), glass, 0, SY, CF + 0.008);
 
-    // 48 slots: four columns, two blocks of six rows, on one semi-gloss panel.
-    var SLOT_LIP = 0.015;
-    var slot = openingGeos(T, rrPoints(0.92 - 2 * SLOT_LIP, 0.21 - 2 * SLOT_LIP, 0.105 - SLOT_LIP, 10), SLOT_LIP, 0.17, S > 1 ? 6 : 3, 0.004, 0.16);
-    var cols = [-2.05, -0.98, 0.98, 2.05], rows = [], top0 = PY - 0.95;
-    for (i = 0; i < 6; i++) rows.push(top0 - i * 0.37);
-    for (i = 0; i < 6; i++) rows.push(top0 - 2.62 - i * 0.37);
-    var PANEL_Y1 = rows[0] + 0.32, PANEL_Y0 = rows[rows.length - 1] - 0.32, PCY = (PANEL_Y0 + PANEL_Y1) / 2, PZ = CF + 0.002;
-    var panelShape = rrShape(T, SW + 0.1, PANEL_Y1 - PANEL_Y0, 0.1, 10);
-    var bankGeo = roundedBox(T, 0.82, 0.16, 0.16, 0.045, 0.075, 10, 6);
-    var ledGeo = new T.RingGeometry(0.018, 0.028, 32), ledDot = new T.CircleGeometry(0.009, 16);
-    var tipGeo = new T.PlaneGeometry(0.12, 0.016), glowGeo = new T.PlaneGeometry(0.11, 0.11);
-    var edges = [], pockets = [], masks = [], banks = [], leds = [], tips = [], glows = [];
+    // 48 power bank ends: yellow pills flush with the face, four columns (two pairs), two blocks of six rows.
+    var cols = [-1.84, -0.93, 0.93, 1.82], rows = [], top0 = H - 10.16;
+    for (i = 0; i < 6; i++) rows.push(top0 - i * 0.27);
+    for (i = 0; i < 6; i++) rows.push(top0 - 2.21 - i * 0.27);
+    var pill = roundedBox(T, 0.76, 0.18, 0.1, 0.03, 0.09, 8, 3);
+    var notch = new T.PlaneGeometry(0.12, 0.035);
+    var pills = [], notches = [];
     for (var ri = 0; ri < rows.length; ri++) for (var ci = 0; ci < cols.length; ci++) {
-      var x = cols[ci], y = rows[ri], zf = CF - 0.045 + 0.08 + 0.002;
-      panelShape.holes.push(polyShape(T, slot.rim.map(function (p) { return [p[0] + x, p[1] + y - PCY]; })));
-      edges.push([slot.edge, x, y, PZ]); pockets.push([slot.pocket, x, y, PZ]); masks.push([slot.mask, x, y, CF + 0.0005]);
-      banks.push([bankGeo, x, y, CF - 0.045]);
-      leds.push([ledGeo, x + 0.03, y, zf], [ledDot, x + 0.03, y, zf]);
-      glows.push([glowGeo, x + 0.03, y, zf + 0.001]);
-      tips.push([tipGeo, x - 0.25, y + 0.052, zf]);
+      pills.push([pill, cols[ci], rows[ri], CF + 0.01]);
+      notches.push([notch, cols[ci], rows[ri] + 0.03, CF + 0.062]);
     }
-    add(new T.ShapeGeometry(panelShape), panelMat, 0, PCY, PZ);
-    add(mergeGeos(T, masks), maskMat).renderOrder = -10;
-    add(mergeGeos(T, edges), lipMat);
-    add(mergeGeos(T, pockets), recess);
-    add(mergeGeos(T, banks), bankMat);
-    add(mergeGeos(T, leds), green);
-    add(mergeGeos(T, tips), yellow);
-    add(mergeGeos(T, glows), ledGlow);
-    [slot.edge, slot.pocket, slot.mask, bankGeo, ledGeo, ledDot, tipGeo, glowGeo].forEach(function (g) { g.dispose(); });
+    add(mergeGeos(T, pills), bankYellow);
+    add(mergeGeos(T, notches), notchMat);
+    pill.dispose(); notch.dispose();
 
-    // Yellow name badge near the foot
-    add(decalGeo(T, 1.6, 0.4, 0.2), new T.MeshBasicMaterial({ map: badgeTex, toneMapped: false }), 0, (PL_H + PANEL_Y0) / 2, CF + 0.004);
+    // Brand badge near the foot
+    add(decalGeo(T, 1.9, 0.56, 0.28), new T.MeshBasicMaterial({ map: badgeTex, toneMapped: false }), 0, 2.23, CF + 0.004);
 
     kiosk.position.y = -H / 2;
     var obj = new T.Group();
     obj.add(kiosk);
-    return { object: obj, H: H, R: 0.5 * Math.hypot(W, D), shadow: [W - 0.03, D - 0.03, 0.2], floor: 26 };
+    return { object: obj, H: H, R: 0.5 * Math.hypot(W, D), shadow: [W - 0.03, D - 0.03, 0.12], floor: 26 };
   }
 
   /* ---------- The power bank (matches the power bank picture) ----------
@@ -2566,7 +2538,7 @@ person for scale</span></span>
   var viewOpts = {
     'kiosk-3d': {
       item: 'kiosk-3d', panelId: 'kiosk3d', thumbId: 'thumb-kiosk-3d', build: buildKiosk, yaw: 0.42,
-      fallbackSrc: 'img/kiosk-render.webp?v=2', fallbackLabel: 'The Charged YYJ stand-up kiosk, 1.78 metres tall, with 48 power bank slots.'
+      fallbackSrc: 'img/kiosk-render.webp?v=3', fallbackLabel: 'The Charged YYJ stand-up kiosk, 1.78 metres tall, with 48 power bank slots.'
     },
     'power-bank-3d': {
       item: 'power-bank-3d', panelId: 'bank3d', thumbId: 'thumb-power-bank-3d', build: buildBank, yaw: 0.5,
