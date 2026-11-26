@@ -577,7 +577,7 @@ person for scale</span></span>
       <div class="panel panel-3d" data-panel="kiosk-3d" id="kiosk3d" tabindex="0" role="img"
         aria-label="3D model of the Charged YYJ stand-up kiosk, 1.78 metres tall, with a 43-inch screen and 48 power bank slots. Drag, or use the arrow keys, to turn it."></div>
       <div class="panel zoomable" data-panel="kiosk-photo" hidden>
-        <img src="img/kiosk-render.webp" alt="The Charged YYJ stand-up kiosk: a tall black cabinet with a 43-inch portrait screen saying Phone dying?, a rent panel below it and 48 power bank slots, with a snowboard leaning on its side for scale" loading="lazy">
+        <img src="img/kiosk-render.webp" alt="The Charged YYJ stand-up kiosk: a tall black cabinet with a 43-inch portrait screen saying Phone dying?, a rent panel below it and 48 power bank slots" loading="lazy">
       </div>
       <div class="panel panel-3d" data-panel="power-bank-3d" id="bank3d" tabindex="0" role="img" hidden
         aria-label="3D model of the Charged YYJ power bank, 132 by 66 by 15 millimetres, with built-in Lightning, USB-C and Micro-USB cables on the back. Drag, or use the arrow keys, to turn it."></div>
@@ -609,7 +609,7 @@ person for scale</span></span>
       </article>
       <article class="copy" id="detail-kiosk-photo" data-detail="kiosk-photo" hidden>
         <h2>[kiosk, studio render]</h2>
-        <p>A studio render made from our 3D model, built to the kiosk's real outer size, with a 155 cm snowboard beside it for scale. Take a power bank from any slot and return it to any free slot.</p>
+        <p>A studio render made from our 3D model, built to the kiosk's real outer size. Take a power bank from any slot and return it to any free slot.</p>
         <dl class="specs">
           <dt>Slots</dt><dd>48, in four columns</dd>
           <dt>Screen</dt><dd>43-inch, portrait</dd>
@@ -2219,41 +2219,10 @@ person for scale</span></span>
     // Yellow name badge near the foot
     add(decalGeo(T, 1.6, 0.4, 0.2), new T.MeshBasicMaterial({ map: badgeTex, toneMapped: false }), 0, (PL_H + PANEL_Y0) / 2, CF + 0.004);
 
-    // Snowboard for scale: 155 cm long, 25 cm wide, leaning on the kiosk's right side.
-    var BL = 15.5, BWd = 2.5, BT = 0.12;
-    var bcv = document.createElement('canvas'); bcv.width = Math.round(256 * S); bcv.height = Math.round(1536 * S);
-    var bg2 = bcv.getContext('2d'); bg2.scale(bcv.width / 256, bcv.height / 1536);
-    (function (w, h) {
-      var gr = bg2.createLinearGradient(0, 0, 0, h);
-      gr.addColorStop(0, '#e9ecef'); gr.addColorStop(1, '#c9d2db');
-      bg2.fillStyle = gr; bg2.fillRect(0, 0, w, h);
-      bg2.fillStyle = '#1d2a3a'; bg2.fillRect(0, h * 0.30, w, 46); bg2.fillRect(0, h * 0.66, w, 46);
-      bg2.fillStyle = '#f5c518'; bg2.fillRect(0, h * 0.30 + 52, w, 14); bg2.fillRect(0, h * 0.66 + 52, w, 14);
-      bg2.save(); bg2.translate(w / 2, h / 2); bg2.rotate(-Math.PI / 2);
-      bg2.fillStyle = '#1d2a3a'; bg2.font = '800 92px ' + SANS; bg2.textAlign = 'center'; bg2.textBaseline = 'middle';
-      bg2.fillText('155 cm', 0, 0); bg2.restore();
-    })(256, 1536);
-    var boardTex = canvasTex(T, bcv, kit.aniso);
-    var board = new T.Group();
-    board.add(new T.Mesh(roundedBox(T, BWd, BL, BT, 0.05, 1.1, 16, 4),
-      new T.MeshPhysicalMaterial({ color: new T.Color(0.05, 0.05, 0.06), roughness: 0.35, metalness: 0.1, clearcoat: 0.6 })));
-    var top = new T.Mesh(decalGeo(T, BWd - 0.08, BL - 0.08, 1.05), new T.MeshStandardMaterial({ map: boardTex, roughness: 0.4 }));
-    top.position.z = BT / 2 + 0.003; board.add(top);
-    var lean = Math.atan2(1.9, BL);
-    board.rotation.z = lean;
-    board.position.set(CW / 2 + 0.06 + BWd / 2 + (BL / 2) * Math.sin(lean), (BL / 2) * Math.cos(lean) + 0.02, 0.2);
-    kiosk.add(board);
-    // soft contact shadow where the board's tail meets the floor
-    var bsh = new T.Mesh(new T.PlaneGeometry(3.4, 1.4), new T.MeshBasicMaterial({ map: radialTex(T, [[0, 'rgba(0,0,0,0.75)'], [0.5, 'rgba(0,0,0,0.3)'], [1, 'rgba(0,0,0,0)']]),
-      transparent: true, depthWrite: false }));
-    bsh.rotation.x = -Math.PI / 2;
-    bsh.position.set(board.position.x + (BL / 2) * Math.sin(lean), 0.01, 0.2);
-    kiosk.add(bsh);
-
     kiosk.position.y = -H / 2;
     var obj = new T.Group();
     obj.add(kiosk);
-    return { object: obj, H: H, R: 0.5 * Math.hypot(W + 2 * 4.6, D), shadow: [W - 0.03, D - 0.03, 0.2], floor: 30 };
+    return { object: obj, H: H, R: 0.5 * Math.hypot(W, D), shadow: [W - 0.03, D - 0.03, 0.2], floor: 26 };
   }
 
   /* ---------- The power bank (matches the power bank picture) ----------
@@ -2402,7 +2371,7 @@ person for scale</span></span>
     el.appendChild(cv);
 
     var scene = new T.Scene();
-    var cam = new T.PerspectiveCamera(26, 1, 0.5, 80);
+    var cam = new T.PerspectiveCamera(26, 1, 0.5, 400);
     var built;
     // Texture detail follows the pixels the view really has: phones keep the light 1x textures, big
     // high-density views (and the studio still) get 1.5x so small text stays sharp, very big ones 2x.
