@@ -542,13 +542,13 @@ Victoria BC</p>
 
     <nav class="picker" role="tablist" aria-label="Choose what to look at" aria-orientation="vertical">
       <button class="pick" type="button" role="tab" id="tab-kiosk-3d" data-item="kiosk-3d" aria-controls="view" aria-selected="true">
-        <span class="thumb"><img id="thumb-kiosk-3d" src="img/kiosk-render-thumb.webp" alt="" loading="lazy"><span class="tag">3D</span></span>
+        <span class="thumb"><img id="thumb-kiosk-3d" src="img/kiosk-render-thumb.webp?v=2" alt="" loading="lazy"><span class="tag">3D</span></span>
         <span class="meta"><span>Kiosk
 3D</span><span>48 slots, 43-inch screen
 drag to turn</span></span>
       </button>
       <button class="pick" type="button" role="tab" id="tab-kiosk-photo" data-item="kiosk-photo" aria-controls="view" aria-selected="false" tabindex="-1">
-        <span class="thumb"><img src="img/kiosk-render-thumb.webp" alt="" loading="lazy"></span>
+        <span class="thumb"><img src="img/kiosk-render-thumb.webp?v=2" alt="" loading="lazy"></span>
         <span class="meta"><span>Kiosk
 studio render</span><span>48 slots
 1.78 m tall</span></span>
@@ -577,7 +577,7 @@ person for scale</span></span>
       <div class="panel panel-3d" data-panel="kiosk-3d" id="kiosk3d" tabindex="0" role="img"
         aria-label="3D model of the Charged YYJ stand-up kiosk, 1.78 metres tall, with a 43-inch screen and 48 power bank slots. Drag, or use the arrow keys, to turn it."></div>
       <div class="panel zoomable" data-panel="kiosk-photo" hidden>
-        <img src="img/kiosk-render.webp" alt="The Charged YYJ stand-up kiosk: a tall black cabinet with a 43-inch portrait screen saying Phone dying?, a rent panel below it and 48 power bank slots" loading="lazy">
+        <img src="img/kiosk-render.webp?v=2" alt="The Charged YYJ stand-up kiosk: a tall black cabinet with a 43-inch portrait screen saying Phone dying?, a rent panel below it and 48 power bank slots" loading="lazy">
       </div>
       <div class="panel panel-3d" data-panel="power-bank-3d" id="bank3d" tabindex="0" role="img" hidden
         aria-label="3D model of the Charged YYJ power bank, 132 by 66 by 15 millimetres, with built-in Lightning, USB-C and Micro-USB cables on the back. Drag, or use the arrow keys, to turn it."></div>
@@ -763,7 +763,7 @@ person for scale</span></span>
      ======================================================================== */
   var ITEMS = {
     'kiosk-3d': { what: 'Kiosk · 3D', act: 'Drag to turn' },
-    'kiosk-photo': { what: 'Kiosk · studio render', full: 'img/kiosk-render.webp' },
+    'kiosk-photo': { what: 'Kiosk · studio render', full: 'img/kiosk-render.webp?v=2' },
     'power-bank-3d': { what: 'Power bank · 3D', act: 'Drag to turn' },
     'power-bank-photo': { what: 'Power bank · picture', full: 'img/power-bank-hero.webp' },
     'spec-sheet': { what: 'Spec sheet · scale drawing', full: 'img/kiosk-spec-sheet-full.webp' }
@@ -2566,7 +2566,7 @@ person for scale</span></span>
   var viewOpts = {
     'kiosk-3d': {
       item: 'kiosk-3d', panelId: 'kiosk3d', thumbId: 'thumb-kiosk-3d', build: buildKiosk, yaw: 0.42,
-      fallbackSrc: 'img/kiosk-render.webp', fallbackLabel: 'The Charged YYJ stand-up kiosk, 1.78 metres tall, with 48 power bank slots.'
+      fallbackSrc: 'img/kiosk-render.webp?v=2', fallbackLabel: 'The Charged YYJ stand-up kiosk, 1.78 metres tall, with 48 power bank slots.'
     },
     'power-bank-3d': {
       item: 'power-bank-3d', panelId: 'bank3d', thumbId: 'thumb-power-bank-3d', build: buildBank, yaw: 0.5,
