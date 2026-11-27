@@ -542,13 +542,13 @@ Victoria BC</p>
 
     <nav class="picker" role="tablist" aria-label="Choose what to look at" aria-orientation="vertical">
       <button class="pick" type="button" role="tab" id="tab-kiosk-3d" data-item="kiosk-3d" aria-controls="view" aria-selected="true">
-        <span class="thumb"><img id="thumb-kiosk-3d" src="img/kiosk-render-thumb.webp?v=3" alt="" loading="lazy"><span class="tag">3D</span></span>
+        <span class="thumb"><img id="thumb-kiosk-3d" src="img/kiosk-render-thumb.webp?v=4" alt="" loading="lazy"><span class="tag">3D</span></span>
         <span class="meta"><span>Kiosk
 3D</span><span>48 slots, 43-inch screen
 drag to turn</span></span>
       </button>
       <button class="pick" type="button" role="tab" id="tab-kiosk-photo" data-item="kiosk-photo" aria-controls="view" aria-selected="false" tabindex="-1">
-        <span class="thumb"><img src="img/kiosk-render-thumb.webp?v=3" alt="" loading="lazy"></span>
+        <span class="thumb"><img src="img/kiosk-render-thumb.webp?v=4" alt="" loading="lazy"></span>
         <span class="meta"><span>Kiosk
 studio render</span><span>48 slots
 1.78 m tall</span></span>
@@ -566,7 +566,7 @@ picture</span><span>Front and back
 5,000 mAh</span></span>
       </button>
       <button class="pick" type="button" role="tab" id="tab-spec-sheet" data-item="spec-sheet" aria-controls="view" aria-selected="false" tabindex="-1">
-        <span class="thumb"><img src="img/kiosk-spec-sheet-thumb.webp?v=3" alt="" loading="lazy"></span>
+        <span class="thumb"><img src="img/kiosk-spec-sheet-thumb.webp?v=4" alt="" loading="lazy"></span>
         <span class="meta"><span>Spec sheet
 scale drawing</span><span>664 x 180 x 1783 mm
 person for scale</span></span>
@@ -577,7 +577,7 @@ person for scale</span></span>
       <div class="panel panel-3d" data-panel="kiosk-3d" id="kiosk3d" tabindex="0" role="img"
         aria-label="3D model of the Charged YYJ stand-up kiosk, 1.78 metres tall, with a 43-inch screen and 48 power bank slots. Drag, or use the arrow keys, to turn it."></div>
       <div class="panel zoomable" data-panel="kiosk-photo" hidden>
-        <img src="img/kiosk-render.webp?v=3" alt="The Charged YYJ stand-up kiosk: a tall black cabinet with a 43-inch portrait screen saying Phone dying?, a rent panel below it and 48 power bank slots" loading="lazy">
+        <img src="img/kiosk-render.webp?v=4" alt="The Charged YYJ stand-up kiosk: a tall black cabinet with a 43-inch portrait screen saying Phone dying?, a rent panel below it and 48 power bank slots" loading="lazy">
       </div>
       <div class="panel panel-3d" data-panel="power-bank-3d" id="bank3d" tabindex="0" role="img" hidden
         aria-label="3D model of the Charged YYJ power bank, 132 by 66 by 15 millimetres, with built-in Lightning, USB-C and Micro-USB cables on the back. Drag, or use the arrow keys, to turn it."></div>
@@ -585,7 +585,7 @@ person for scale</span></span>
         <img src="img/power-bank-hero.webp" alt="A Charged YYJ power bank, front and back, with built-in Lightning, USB-C and Micro-USB cables" loading="lazy">
       </div>
       <div class="panel zoomable" data-panel="spec-sheet" hidden>
-        <img class="paper" src="img/kiosk-spec-sheet-full.webp?v=3" alt="Charged YYJ kiosk spec sheet: front and side views with dimensions (664 by 180 mm footprint, 1,783 mm tall), and the kiosk beside a 175 cm person, a 155 cm snowboard and a drinking fountain for scale" loading="lazy">
+        <img class="paper" src="img/kiosk-spec-sheet-full.webp?v=4" alt="Charged YYJ kiosk spec sheet: front and side views with dimensions (664 by 180 mm footprint, 1,783 mm tall), and the kiosk beside a 175 cm person, a 155 cm snowboard and a drinking fountain for scale" loading="lazy">
       </div>
       <div class="viewbar">
         <span class="what" id="view-what">Kiosk · 3D</span>
@@ -603,7 +603,7 @@ person for scale</span></span>
           <dt>Slots</dt><dd>48 power banks</dd>
           <dt>Screen</dt><dd>43-inch</dd>
           <dt>Power</dt><dd>One regular 120 V outlet, 350 W rated</dd>
-          <dt>Pay</dt><dd>Scan the QR code, pay by phone: Apple Pay, Google Pay, Visa, Mastercard</dd>
+          <dt>Pay</dt><dd>Tap a card or phone on the built-in Nayax card reader: Visa, Mastercard, Apple Pay, Google Pay</dd>
           <dt>Staff</dt><dd>Hands-off: we stock and look after it</dd>
         </dl>
         <p class="hint">Drag to turn it, or use the arrow keys.</p>
@@ -764,10 +764,10 @@ person for scale</span></span>
      ======================================================================== */
   var ITEMS = {
     'kiosk-3d': { what: 'Kiosk · 3D', act: 'Drag to turn' },
-    'kiosk-photo': { what: 'Kiosk · studio render', full: 'img/kiosk-render.webp?v=3' },
+    'kiosk-photo': { what: 'Kiosk · studio render', full: 'img/kiosk-render.webp?v=4' },
     'power-bank-3d': { what: 'Power bank · 3D', act: 'Drag to turn' },
     'power-bank-photo': { what: 'Power bank · picture', full: 'img/power-bank-hero.webp' },
-    'spec-sheet': { what: 'Spec sheet · scale drawing', full: 'img/kiosk-spec-sheet-full.webp?v=3' }
+    'spec-sheet': { what: 'Spec sheet · scale drawing', full: 'img/kiosk-spec-sheet-full.webp?v=4' }
   };
   // While someone turns a 3D model the dots tuck away; they come back 2 seconds after it stops.
   var dotsHold = { until: 0 };
@@ -2073,8 +2073,9 @@ person for scale</span></span>
      Matched to the factory catalogue picture and spec table: 664 mm wide, 180 mm deep, 1783 mm tall.
      Matte black steel; a thin flat front slab with small rounded top corners, a sloped back box
      behind it (deeper at the foot), a flat base plate. The 43-inch portrait screen fills the top with
-     a thin bezel; its bottom strip is the white rental bar (QR code, steps, payment marks). Below it,
-     48 yellow power bank ends sit flush in four columns (two pairs), in two blocks of six rows, and
+     a thin bezel; its bottom strip is the white rental bar (tap mark, steps, payment marks). Below it,
+     48 yellow power bank ends sit flush in four columns (two pairs), in two blocks of six rows; the
+     Nayax tap card reader sits in the centre gap at the top of the upper block (factory photo), and
      the brand badge is a yellow pill near the foot. 1 unit = 100 mm. */
   function buildKiosk(T, kit) {
     var W = 6.64, D = 1.8, H = 17.83;
@@ -2108,21 +2109,16 @@ person for scale</span></span>
       g2.save(); g2.translate(430, 770); g2.fillStyle = '#f5c518';
       g2.beginPath(); g2.moveTo(30, -130); g2.lineTo(-55, 20); g2.lineTo(0, 20); g2.lineTo(-28, 130); g2.lineTo(65, -28); g2.lineTo(10, -28); g2.closePath(); g2.fill();
       g2.restore();
-      // white rental bar: QR, title, arrow, steps, payment marks
+      // white rental bar: tap-to-pay mark, title, arrow down to the reader, steps, payment marks
       g2.fillStyle = '#ffffff'; g2.fillRect(0, sh, w, BAR);
-      var qx = 14, qy = sh + 12, qs = 88, cell = qs / 22;
-      g2.fillStyle = '#111';
-      for (var yy = 0; yy < 22; yy++) for (var xx = 0; xx < 22; xx++) {
-        var finder = (xx < 7 && yy < 7) || (xx > 14 && yy < 7) || (xx < 7 && yy > 14);
-        var on = finder ? ((xx % 21 === 0 || yy % 21 === 0 || xx === 6 || yy === 6 || xx === 15 || yy === 15) || ((xx % 15 > 1 && xx % 15 < 5) && (yy % 15 > 1 && yy % 15 < 5)))
-          : ((xx * 7 + yy * 13 + xx * yy) % 5 < 2);
-        if (on) g2.fillRect(qx + xx * cell, qy + yy * cell, cell + 0.3, cell + 0.3);
-      }
+      g2.fillStyle = '#111'; rrect(g2, 14, sh + 12, 88, 88, 10); g2.fill();
+      g2.strokeStyle = '#f5c518'; g2.lineWidth = 6; g2.lineCap = 'round';
+      for (var wv = 0; wv < 4; wv++) { g2.beginPath(); g2.arc(40, sh + 56, 10 + wv * 11, -Math.PI / 4, Math.PI / 4); g2.stroke(); }
       g2.fillStyle = '#111'; g2.font = '700 27px ' + SANS; g2.fillText('Power Bank Rental Station', 116, sh + 38);
-      g2.font = '700 30px ' + SANS; g2.fillText('←', 118, sh + 74);
-      g2.fillStyle = '#111'; rrect(g2, 158, sh + 52, 262, 28, 4); g2.fill();
-      g2.fillStyle = '#f5c518'; g2.font = '600 16px ' + SANS; g2.fillText('Scan   ·   Rent   ·   Charge   ·   Return', 170, sh + 72);
-      g2.fillStyle = '#555'; g2.font = '600 15px ' + SANS; g2.fillText('Apple Pay   Google Pay   Visa   Mastercard', 116, sh + 102);
+      g2.font = '700 30px ' + SANS; g2.fillText('↓', 120, sh + 76);
+      g2.fillStyle = '#111'; rrect(g2, 158, sh + 52, 286, 28, 4); g2.fill();
+      g2.fillStyle = '#f5c518'; g2.font = '600 16px ' + SANS; g2.fillText('Tap   ·   Rent   ·   Charge   ·   Return', 176, sh + 72);
+      g2.fillStyle = '#555'; g2.font = '600 15px ' + SANS; g2.fillText('Visa   Mastercard   Apple Pay   Google Pay', 116, sh + 102);
       g2.fillStyle = '#f5c518'; g2.font = '900 44px ' + SANS; g2.fillText('⚡', 486, sh + 66);
       g2.fillStyle = '#111'; g2.font = '800 15px ' + SANS; g2.fillText('CHARGED YYJ', 456, sh + 98);
     })(576, 1024);
@@ -2187,6 +2183,24 @@ person for scale</span></span>
     add(mergeGeos(T, pills), bankYellow);
     add(mergeGeos(T, notches), notchMat);
     pill.dispose(); notch.dispose();
+
+    // Nayax tap card reader: yellow square pad in the centre gap, top of the upper block, "TAP TO PAY" under it.
+    var rc = document.createElement('canvas'); rc.width = Math.round(256 * S); rc.height = Math.round(200 * S);
+    var r2 = rc.getContext('2d'); r2.scale(rc.width / 256, rc.height / 200);
+    r2.fillStyle = '#f5c518'; r2.textAlign = 'center'; r2.textBaseline = 'alphabetic';
+    r2.font = '800 44px ' + SANS; r2.fillText('TAP TO', 128, 70);
+    r2.font = '900 88px ' + SANS; r2.fillText('PAY', 128, 160);
+    var readerTex = canvasTex(T, rc, kit.aniso);
+    var pc = document.createElement('canvas'); pc.width = Math.round(256 * S); pc.height = Math.round(240 * S);
+    var p2 = pc.getContext('2d'); p2.scale(pc.width / 256, pc.height / 240);
+    p2.fillStyle = '#f2c200'; p2.fillRect(0, 0, 256, 240);
+    p2.strokeStyle = '#2a2a2a'; p2.lineWidth = 9; p2.lineCap = 'round';
+    for (i = 0; i < 4; i++) { p2.beginPath(); p2.arc(86, 120, 18 + i * 22, -Math.PI / 4, Math.PI / 4); p2.stroke(); }
+    var padTex = canvasTex(T, pc, kit.aniso);
+    var padY = top0 - 0.15;
+    add(roundedBox(T, 0.46, 0.43, 0.05, 0.015, 0.04, 6, 2), new T.MeshStandardMaterial({ color: srgb(T, 0xf2c200), roughness: 0.4 }), 0, padY, CF + 0.025);
+    add(decalGeo(T, 0.42, 0.39, 0.03), new T.MeshBasicMaterial({ map: padTex, toneMapped: false }), 0, padY, CF + 0.052);
+    add(new T.PlaneGeometry(0.5, 0.39), new T.MeshBasicMaterial({ map: readerTex, transparent: true, toneMapped: false }), 0, padY - 0.45, CF + 0.004);
 
     // Brand badge near the foot
     add(decalGeo(T, 1.9, 0.56, 0.28), new T.MeshBasicMaterial({ map: badgeTex, toneMapped: false }), 0, 2.23, CF + 0.004);
@@ -2538,7 +2552,7 @@ person for scale</span></span>
   var viewOpts = {
     'kiosk-3d': {
       item: 'kiosk-3d', panelId: 'kiosk3d', thumbId: 'thumb-kiosk-3d', build: buildKiosk, yaw: 0.42,
-      fallbackSrc: 'img/kiosk-render.webp?v=3', fallbackLabel: 'The Charged YYJ stand-up kiosk, 1.78 metres tall, with 48 power bank slots.'
+      fallbackSrc: 'img/kiosk-render.webp?v=4', fallbackLabel: 'The Charged YYJ stand-up kiosk, 1.78 metres tall, with 48 power bank slots.'
     },
     'power-bank-3d': {
       item: 'power-bank-3d', panelId: 'bank3d', thumbId: 'thumb-power-bank-3d', build: buildBank, yaw: 0.5,
